@@ -4,7 +4,7 @@ default="Gemini"
 
 menu="\
 󱚟 Default\n\
-  ----
+  ----\n\
  ChatGPT\n\
 󰯲 ComfyUI\n\
 󰫢 Gemini\n\
@@ -12,11 +12,10 @@ menu="\
  Open WebUI\n\
 "
 
-if [ "$menu" == "Default" ]; then
-	menu=$default
-fi
+choice=$(printf "%b" "$menu" | dmenu | cut -d' ' -f2-)
+[ "$choice" = "Default" ] && choice="$default"
 
-case $(printf "$menu" | menu -p "AI" "$@") in
+case "$choice" in
 	*Default* ) open https://gemini.google.com ;;
 	*ChatGPT* ) open https://chatgpt.com ;;
 	*ComfyUI* ) open http://127.0.0.1:8188 ;;
