@@ -1,18 +1,20 @@
 #!/bin/sh
 
 menu="\
- Open WebUI\n\
-󰯲 ComfyUI\n\
+󱚟 Default\n\
   ----
  ChatGPT\n\
+󰯲 ComfyUI\n\
 󰫢 Gemini\n\
  Grok\n\
+ Open WebUI\n\
 "
 
 case $(printf "$menu" | menu -p "AI" "$@") in
-	*WebUI*   ) open http://127.0.0.1:8080 ;;
-	*ComfyUI* ) open http://127.0.0.1:8188 ;;
+	*Default* ) open https://gemini.google.com ;;
 	*ChatGPT* ) open https://chatgpt.com ;;
+	*ComfyUI* ) open http://127.0.0.1:8188 ;;
 	*Gemini*  ) open https://gemini.google.com ;;
 	*Grok*    ) open https://grok.com ;;
+	*WebUI*   ) open http://127.0.0.1:8080 ;;
 esac
