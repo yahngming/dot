@@ -12,7 +12,7 @@ menu="\
  Open WebUI\n\
 "
 
-choice=$(printf "%b" "$menu" | dmenu | cut -d' ' -f2-)
+choice=$(printf "$menu" | menu -p "AI" "$@" | cut -d' ' -f2-)
 [ "$choice" = "Default" ] && choice="$default"
 
 case "$choice" in
