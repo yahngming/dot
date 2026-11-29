@@ -1,5 +1,7 @@
 #!/bin/sh
 
+default="Gemini"
+
 menu="\
 󱚟 Default\n\
   ----
