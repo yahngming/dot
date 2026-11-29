@@ -12,6 +12,10 @@ menu="\
  Open WebUI\n\
 "
 
+if [ "$menu" == "Default" ]; then
+	menu=$default
+fi
+
 case $(printf "$menu" | menu -p "AI" "$@") in
 	*Default* ) open https://gemini.google.com ;;
 	*ChatGPT* ) open https://chatgpt.com ;;
