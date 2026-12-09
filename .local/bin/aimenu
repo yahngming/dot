@@ -9,7 +9,8 @@ menu="\
 󰯲 ComfyUI\n\
 󰫢 Gemini\n\
  Grok\n\
- Open WebUI\n\
+󰵰 Hermes\n\
+ WebUI\n\
 "
 
 choice=$(printf "$menu" | menu -p "AI" "$@" | cut -d' ' -f2-)
@@ -20,5 +21,6 @@ case "$choice" in
 	*ComfyUI* ) open http://127.0.0.1:8188 ;;
 	*Gemini*  ) open https://gemini.google.com ;;
 	*Grok*    ) open https://grok.com ;;
+	*Hermes*  ) tui hermes ;;
 	*WebUI*   ) open http://127.0.0.1:8080 ;;
 esac
