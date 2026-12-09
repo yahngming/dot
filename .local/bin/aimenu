@@ -1,6 +1,6 @@
 #!/bin/sh
 
-default="Hermes"
+default="Open WebUI"
 
 menu="\
 󱚟 Default\n\
@@ -9,18 +9,16 @@ menu="\
 󰯲 ComfyUI\n\
 󰫢 Gemini\n\
  Grok\n\
-󰵰 Hermes\n\
- WebUI\n\
+ Open WebUI\n\
 "
 
 choice=$(printf "$menu" | menu -p "AI:$default" "$@" | cut -d' ' -f2-)
 [ "$choice" = "Default" ] && choice="$default"
 
 case "$choice" in
-	*ChatGPT* ) open https://chatgpt.com ;;
-	*ComfyUI* ) open http://127.0.0.1:8188 ;;
-	*Gemini*  ) open https://gemini.google.com ;;
-	*Grok*    ) open https://grok.com ;;
-	*Hermes*  ) tui hermes ;;
-	*WebUI*   ) open http://127.0.0.1:8080 ;;
+	*ChatGPT*    ) open https://chatgpt.com ;;
+	*ComfyUI*    ) open http://127.0.0.1:8188 ;;
+	*Gemini*     ) open https://gemini.google.com ;;
+	*Grok*       ) open https://grok.com ;;
+	*Open WebUI* ) open http://127.0.0.1:8080 ;;
 esac
