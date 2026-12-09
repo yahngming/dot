@@ -1,6 +1,6 @@
 #!/bin/sh
 
-default="Gemini"
+default="Hermes"
 
 menu="\
 󱚟 Default\n\
@@ -13,7 +13,7 @@ menu="\
  WebUI\n\
 "
 
-choice=$(printf "$menu" | menu -p "AI" "$@" | cut -d' ' -f2-)
+choice=$(printf "$menu" | menu -p "AI:$default" "$@" | cut -d' ' -f2-)
 [ "$choice" = "Default" ] && choice="$default"
 
 case "$choice" in
