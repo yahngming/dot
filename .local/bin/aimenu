@@ -16,9 +16,9 @@ choice=$(printf "$menu" | menu -p "AI:$default" "$@" | cut -d' ' -f2-)
 [ "$choice" = "Default" ] && choice="$default"
 
 case "$choice" in
-	*ChatGPT*    ) open https://chatgpt.com ;;
-	*ComfyUI*    ) open http://127.0.0.1:8188 ;;
-	*Gemini*     ) open https://gemini.google.com ;;
-	*Grok*       ) open https://grok.com ;;
-	*Open WebUI* ) open http://127.0.0.1:8080 ;;
+	*ChatGPT* ) open https://chatgpt.com ;;
+	*ComfyUI* ) open http://127.0.0.1:8188 ;;
+	*Gemini*  ) open https://gemini.google.com ;;
+	*Grok*    ) open https://grok.com ;;
+	*WebUI*   ) open http://127.0.0.1:8080 ;;
 esac
