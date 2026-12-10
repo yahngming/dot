@@ -1,6 +1,6 @@
 #!/bin/sh
 
-default="WebUI"
+default="Open WebUI"
 
 menu="\
 󱚟 Default:$default\n\
@@ -9,7 +9,7 @@ menu="\
 󰯲 ComfyUI\n\
 󰫢 Gemini\n\
  Grok\n\
- WebUI\n\
+ Open WebUI\n\
 "
 
 choice=$(printf "$menu" | menu -p "AI" "$@" | cut -d' ' -f2-)
