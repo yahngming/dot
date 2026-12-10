@@ -15,7 +15,7 @@ menu="\
 choice=$(printf "$menu" | menu -p "AI" "$@" | cut -d' ' -f2-)
 [ "$choice" = "Default" ] && choice="$default"
 
-case "$choice" in
+case $(printf "$menu" | menu -p "AI" "$@" in
 	*ChatGPT* ) open https://chatgpt.com ;;
 	*ComfyUI* ) open http://127.0.0.1:8188 ;;
 	*Gemini*  ) open https://gemini.google.com ;;
