@@ -3,7 +3,7 @@
 default="WebUI"
 
 menu="\
-󱚟 Default\n\
+󱚟 Default:$default\n\
   ----\n\
  ChatGPT\n\
 󰯲 ComfyUI\n\
@@ -12,7 +12,7 @@ menu="\
  WebUI\n\
 "
 
-choice=$(printf "$menu" | menu -p "AI:$default" "$@" | cut -d' ' -f2-)
+choice=$(printf "$menu" | menu -p "AI" "$@" | cut -d' ' -f2-)
 [ "$choice" = "Default" ] && choice="$default"
 
 case "$choice" in
