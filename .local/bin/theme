@@ -1,7 +1,8 @@
 #!/bin/sh
 
 setup() {
-	if [ "$(awk '{print $1; exit}' "$config")" == "auto" ]; then
+	theme=$(awk '{print $1; exit}' "$config")
+	if [ "$theme" == "auto" ]; then
 		if [[ "$(date +%H:%M)" < "06:00" ]] || [[ "$(date +%H:%M)" > "18:00" ]]; then
 			theme="dark"
 		else
@@ -62,9 +63,8 @@ help() {
 }
 
 config="$HOME/.config/theme"
-theme=$(awk '{print $1; exit}' "$config")
 
 case "$@" in
 	setup|auto|dark|light|help ) $@ ;;
-	*                          ) echo "$theme" ;;
+	*                          ) echo "$(awk '{print $1; exit}' "$config")" ;;
 esac
