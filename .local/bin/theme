@@ -1,6 +1,6 @@
 #!/bin/sh
 
-setup() {
+get() {
 	theme=$(awk '{print $1; exit}' "$config")
 	if [ "$theme" == "auto" ]; then
 		if [[ "$(date +%H:%M)" < "06:00" ]] || [[ "$(date +%H:%M)" > "18:00" ]]; then
@@ -9,6 +9,10 @@ setup() {
 			theme="light"
 		fi
 	fi
+}
+
+setup() {
+	get
 	if [ "$QT_STYLE_OVERRIDE" == "Windows" ]; then
 		COLOR_SCHEME="prefer-light"
 		GTK_THEME="Chicago95"
@@ -63,8 +67,9 @@ help() {
 }
 
 config="$HOME/.config/theme"
+get
 
 case "$@" in
 	setup|auto|dark|light|help ) $@ ;;
-	*                          ) echo "$(awk '{print $1; exit}' "$config")" ;;
+	*                          ) echo "$theme" ;;
 esac
