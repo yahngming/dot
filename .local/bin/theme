@@ -1,7 +1,7 @@
 #!/bin/sh
 
 setup() {
-	if [ "$(awk '{print $1; exit}' "$config")" == "auto" ]; then
+	if [ "$(awk '{print $1; exit}' '$config')" == "auto" ]; then
 		if [[ "$(date +%H:%M)" < "06:00" ]] || [[ "$(date +%H:%M)" > "18:00" ]]; then
 			theme="dark"
 		else
