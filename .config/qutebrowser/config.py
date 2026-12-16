@@ -1,30 +1,7 @@
 config.source('colors.py')
 
 c.auto_save.session = True
-c.content.blocking.adblock.lists = [
-	'https://easylist.to/easylist/easylist.txt',
-	'https://easylist.to/easylist/easyprivacy.txt',
-	'https://github.com/AdguardTeam/AdguardFilters/raw/master/ChineseFilter/sections/adservers.txt',
-	'https://github.com/AdguardTeam/AdguardFilters/raw/master/ChineseFilter/sections/adservers_firstparty.txt',
-	'https://github.com/AdguardTeam/AdguardFilters/raw/master/ChineseFilter/sections/allowlist.txt',
-	'https://github.com/AdguardTeam/AdguardFilters/raw/master/ChineseFilter/sections/antiadblock.txt',
-	'https://github.com/AdguardTeam/AdguardFilters/raw/master/ChineseFilter/sections/general_elemhide.txt',
-	'https://github.com/AdguardTeam/AdguardFilters/raw/master/ChineseFilter/sections/general_extensions.txt',
-	'https://github.com/AdguardTeam/AdguardFilters/raw/master/ChineseFilter/sections/general_url.txt',
-	'https://github.com/AdguardTeam/AdguardFilters/raw/master/ChineseFilter/sections/replace.txt',
-	'https://github.com/AdguardTeam/AdguardFilters/raw/master/ChineseFilter/sections/specific.txt',
-	'https://github.com/uBlockOrigin/uAssets/raw/master/filters/annoyances-cookies.txt',
-	'https://github.com/uBlockOrigin/uAssets/raw/master/filters/annoyances-others.txt',
-	'https://github.com/uBlockOrigin/uAssets/raw/master/filters/badware.txt',
-	'https://github.com/uBlockOrigin/uAssets/raw/master/filters/filters.txt',
-	'https://github.com/uBlockOrigin/uAssets/raw/master/filters/lan-block.txt',
-	'https://github.com/uBlockOrigin/uAssets/raw/master/filters/privacy.txt',
-	'https://github.com/uBlockOrigin/uAssets/raw/master/filters/quick-fixes.txt',
-	'https://github.com/uBlockOrigin/uAssets/raw/master/filters/resource-abuse.txt',
-	'https://github.com/uBlockOrigin/uAssets/raw/master/filters/ubo-link-shorteners.txt',
-	'https://github.com/uBlockOrigin/uAssets/raw/master/filters/ubol-filters.txt',
-	'https://github.com/uBlockOrigin/uAssets/raw/master/filters/unbreak.txt'
-]
+c.content.blocking.adblock.lists = ['https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblockdns.txt']
 c.content.user_stylesheets = ['~/.config/qutebrowser/styles/yt.css']
 c.downloads.position = 'bottom'
 c.downloads.remove_finished = 3
