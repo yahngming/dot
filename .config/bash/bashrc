@@ -1,5 +1,4 @@
 [[ $- != *i* ]] && return
-[[ -f /usr/share/git/completion/git-prompt.sh ]] && . /usr/share/git/completion/git-prompt.sh
 [[ ":$PATH:" != *":$HOME/.local/bin:"* ]] && PATH="$HOME/.local/bin:$PATH"
 
 _fzf_compgen_path() {
@@ -75,7 +74,7 @@ export WGETRC="$HOME/.config/wget/wgetrc"
 export XAUTHORITY="$XDG_RUNTIME_DIR/Xauthority"
 export XMODIFIERS="@im=fcitx"
 
-PS1="\[$(tput sc; tput setaf 3; printf '%*s' $COLUMNS $(__git_ps1); tput rc)\]\[$(tput setaf 2)\]\u@\h:\[$(tput setaf 1)\]\w>\[$(tput sgr0)\] "
+PS1="\[$(tput setaf 2)\]\u@\h:\[$(tput setaf 1)\]\w>\[$(tput sgr0)\] "
 
 alias ll="eza --all --color=always --git --git-repos --group-directories-first --icons=always --long"
 
