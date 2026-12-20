@@ -14,7 +14,7 @@ load_config() {
 		: "${CLIP_PASTE_IMG:=xclip -selection clipboard -t image/png -o}"
 		: "${CLIP_TYPE_CLIP:=xclip -selection clipboard -target TARGETS -o}"
 	fi
-	: "${TRANS_ENGINE:=bing}"
+	: "${TRANS_ENGINE:=google}"
 	: "${TRANS_LANGS:=:zh :en :ja}"
 	: "${OCR_LANGS:=eng+jpn+kor}"
 }
