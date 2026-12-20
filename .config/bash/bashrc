@@ -75,8 +75,7 @@ export WGETRC="$HOME/.config/wget/wgetrc"
 export XAUTHORITY="$XDG_RUNTIME_DIR/Xauthority"
 export XMODIFIERS="@im=fcitx"
 
-PS1="\[$(tput sc; tput setaf 3; printf '%*s' $COLUMNS $(__git_ps1); tput rc)\]\[$(tput setaf 2)\]\u@\h:\[$(tput setaf 1)\]\w>\[$(tput sgr0)\] "
-PS1='\[$(g=$(__git_ps1 " (%s)"); c=$(tput cols 2>/dev/null || echo 80); p=$((c - ${#g})); [ -n "$g" ] && [ "$p" -gt 0 ] && printf "\033[s\r\033[33m%*s%s\033[0m\033[u" "$p" "" "$g")\]\[\033[32m\]\u@\h:\[\033[31m\]\w>\[\033[0m\] '
+PS1="\[$(tput setaf 2)\]\u@\h:\[$(tput setaf 1)\]\w$(__git_ps1 " (%s)")>\[$(tput sgr0)\] "
 
 alias ll="eza --all --color=always --git --git-repos --group-directories-first --icons=always --long"
 
