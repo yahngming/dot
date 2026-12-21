@@ -1,7 +1,3 @@
 #!/bin/sh
 
-case "$DESKTOP" in
-	*dwm*                     ) dunst & ;;
-	*hyprland*|*mango*|*niri* ) mako & ;;
-	*xfce*                    ) xfce4-notifyd & ;;
-esac
+$NOTIFY &
