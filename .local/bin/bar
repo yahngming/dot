@@ -1,12 +1,4 @@
 #!/bin/sh
 
-case "$DESKTOP" in
-	*dwm*)
-		pkill status
-		status &
-		;;
-	*hyprland*|*mango*|*niri*)
-		pkill waybar
-		waybar &
-		;;
-esac
+pkill $BAR
+$BAR &
