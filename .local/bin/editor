@@ -1,6 +1,6 @@
 #!/bin/sh
 
-case "$DESKTOP" in
-	*xfce* ) gvim "$@" ;;
+case "$EDITOR" in
+	*gvim* ) $EDITOR "$@" ;;
 	*      ) tui "$EDITOR $@" ;;
 esac
