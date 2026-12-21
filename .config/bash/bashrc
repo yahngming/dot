@@ -38,6 +38,7 @@ start() {
 			;;
 		*xfce*)
 			export EDITOR="gvim"
+			export FILES="thunar"
 			export LAUNCHER="xfce4-appfinder"
 			export QT_STYLE_OVERRIDE="Windows"
 			export TERMINAL="xfce4-terminal"
@@ -49,6 +50,7 @@ start() {
 export BROWSER="firefox"
 export DESKTOP="$(head -n 1 ~/.config/desktop)"
 export EDITOR="vim"
+export FILES="lf"
 export FZF_DEFAULT_COMMAND="fd --exclude .git --follow --hidden --strip-cwd-prefix"
 export FZF_CTRL_T_COMMAND="fd --exclude .git --follow --hidden --strip-cwd-prefix --type file"
 export FZF_ALT_C_COMMAND="fd --exclude .git --follow --hidden --strip-cwd-prefix --type directory"
