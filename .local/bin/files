@@ -2,5 +2,5 @@
 
 case "$FILES" in
 	*thunar* ) $FILES "$@" ;;
-	*        ) tui "lf $@" ;;
+	*        ) tui "$FILES $@" ;;
 esac
