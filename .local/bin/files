@@ -1,6 +1,6 @@
 #!/bin/sh
 
-case "$DESKTOP" in
-	*xfce* ) thunar "$@" ;;
-	*      ) tui "lf $@" ;;
+case "$FILES" in
+	*thunar* ) $FILES "$@" ;;
+	*        ) tui "lf $@" ;;
 esac
