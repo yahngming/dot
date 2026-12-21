@@ -29,17 +29,20 @@ start() {
 		*dwm*)
 			export BAR="status"
 			export LAUNCHER="dmenu"
+			export NOTIFY="dunst"
 			export TERMINAL="st"
 			;;
 		*hyprland*|*mango*|*niri*)
 			export BAR="waybar"
 			export LAUNCHER="fuzzel"
+			export NOTIFY="mako"
 			export TERMINAL="foot"
 			;;
 		*xfce*)
 			export EDITOR="gvim"
 			export FILES="thunar"
 			export LAUNCHER="xfce4-appfinder"
+			export NOTIFY="xfce4-notifyd"
 			export QT_STYLE_OVERRIDE="Windows"
 			export TERMINAL="xfce4-terminal"
 			;;
