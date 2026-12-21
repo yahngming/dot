@@ -6,6 +6,7 @@ case "$@" in
 	asciiquarium*|lavat*|*matrix*|*svr                                              ) class="screensaver" theme="-o initial-color-theme=light" ;;
 	*                                                                               ) class="tui" ;;
 esac
+
 title="$(echo "$@" | cut -d ' ' -f 1)"
 
 case "$TERMINAL" in
