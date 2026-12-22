@@ -165,7 +165,7 @@ window-rule {
 }
 
 window-rule {
-	match app-id="doom"
+	match app-id="Doom"
 	match app-id="libreoffice"
 	match app-id="steam"
 	match title="auncher"
