@@ -9,7 +9,7 @@ case "$extension" in
 	epub|pdf                               ) setsid -f zathura >/dev/null 2>&1 "$1" && exit ;;
 	htm|html|xhtml                         ) w3m "$1" && exit ;;
 	md                                     ) glow --pager "$1" && exit ;;
-	mp3|m4a|ogg|opus|wav                   ) pkill -f "Picture in picture"; setsid -f mpv --autofit=30% --title="Picture in picture" >/dev/null 2>&1 "$1" && exit ;;
+	mp3|m4a|ogg|opus|wav                   ) pkill -f "Picture in picture"; setsid -f mpv --autofit=10% --title="Picture in picture" >/dev/null 2>&1 "$1" && exit ;;
 esac
 
 case "$mimetype" in
