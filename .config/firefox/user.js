@@ -213,11 +213,12 @@ user_pref("findbar.highlightAll", true);
 // visit https://github.com/yokoffing/Betterfox/wiki/Common-Overrides
 // visit https://github.com/yokoffing/Betterfox/wiki/Optional-Hardening
 // Enter your personal overrides below this line:
+user_pref("browser.download.useDownloadDir", false);
+user_pref("browser.newtabpage.enabled", false);
 user_pref("browser.startup.page", 3);
 user_pref("browser.urlbar.trimURLs", false);
 user_pref("network.http.http3.enable", false);
 user_pref("permissions.default.desktop-notification", 0);
-user_pref("permissions.default.geo", 0);
 user_pref("privacy.resistFingerprinting.letterboxing", false);
 user_pref("privacy.userContext.enabled", true);
 user_pref("sidebar.verticalTabs", true);
