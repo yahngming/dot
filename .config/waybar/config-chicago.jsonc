@@ -31,7 +31,7 @@
 		"on-click-middle": "close"
 	},
 	"temperature#cpu": {
-		"hwmon-path": ["/sys/class/hwmon/hwmon3/temp1_input"],
+		"hwmon-path": ["/sys/class/hwmon/hwmon4/temp1_input"],
 		"format": "{temperatureC}",
 		"tooltip-format": "CPU {temperatureC}°C"
 	},
