@@ -4,12 +4,12 @@ extension="$(printf "%s" "${1##*.}" | tr '[:upper:]' '[:lower:]')"
 mimetype="$(file -Lb --mime-type -- "$1")"
 
 case "$extension" in
-	1                                      ) man --local-file "$1" && exit ;;
-	dff|diff                               ) delta --paging always < "$1" && exit ;;
-	epub|pdf                               ) setsid -f zathura >/dev/null 2>&1 "$1" && exit ;;
-	htm|html|xhtml                         ) w3m "$1" && exit ;;
-	md                                     ) glow --pager "$1" && exit ;;
-	mp3|m4a|ogg|opus|wav                   ) pkill -f "Picture in picture"; setsid -f mpv --autofit=10% --title="Picture in picture" >/dev/null 2>&1 "$1" && exit ;;
+	1*                                     ) man --local-file "$1" && exit ;;
+	dff*|diff*                             ) delta --paging always < "$1" && exit ;;
+	epub*|pdf*                             ) setsid -f zathura >/dev/null 2>&1 "$1" && exit ;;
+	htm*|xhtml*                            ) w3m "$1" && exit ;;
+	md*                                    ) glow --pager "$1" && exit ;;
+	mp3*|m4a*|ogg*|opus*|wav*              ) pkill -f "Picture in picture"; setsid -f mpv --autofit=10% --title="Picture in picture" >/dev/null 2>&1 "$1" && exit ;;
 esac
 
 case "$mimetype" in
