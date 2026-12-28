@@ -143,7 +143,7 @@ hl.window_rule({
 
 hl.window_rule({
 	match = {
-		class = "^(center|.*config.*|rquickshare|xdg-desktop-portal-gtk)$",
+		class = "^(center|.*config.*|xdg-desktop-portal-gtk)$",
 	},
 	tag = "+center",
 })
