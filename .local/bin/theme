@@ -68,7 +68,7 @@ help() {
 config="$HOME/.config/theme"
 get
 
-case "$@" in
+case "$1" in
 	setup|auto|dark|light|help ) $@ ;;
 	*                          ) echo "$theme" ;;
 esac
