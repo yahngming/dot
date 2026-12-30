@@ -3,6 +3,7 @@ files = ["colors.toml", "cursor.toml"]
 
 [general]
 autostart = ["autoexec"]
+xwayland_native_resolution = true
 show_cheatsheet = false
 
 [input.keyboard]
@@ -46,13 +47,13 @@ numlock_toggle = true
 "Mod+U" = "spawn music"
 "Mod+V" = "spawn clipmenu"
 "Mod+Z" = "spawn terminal"
-"Mod+Tab" = "window-focus-next"
-"Mod+Backspace" = "window-toggle-floating"
-"Mod+BracketLeft" = "window-consume-left"
-"Mod+BracketRight" = "window-consume-right"
-"Mod+Return" = "window-toggle-fullscreen"
 "Mod+Minus" = "window-modify-primary-extent -0.02"
 "Mod+Equal" = "window-modify-primary-extent +0.02"
+"Mod+Tab" = "window-focus-next"
+"Mod+BracketLeft" = "window-consume-left"
+"Mod+BracketRight" = "window-consume-right"
+"Mod+Backspace" = "window-toggle-floating"
+"Mod+Return" = "window-toggle-fullscreen"
 "Mod+Down" = "window-focus-down"
 "Mod+Up" = "window-focus-up"
 "Mod+Left" = "window-focus-left"
@@ -79,7 +80,7 @@ optimized = false
 enabled = false
 
 [[layer_rule]]
-match.namespace = "^launcher$"
+match.namespace = ["^launcher$"]
 blur = true
 blur_ignore_alpha = 0.5
 
@@ -93,18 +94,18 @@ opacity = 0.9
 shadow = true
 
 [[window_rule]]
-match.app_id = "^bottomright$"
+match.app_id = ["^bottomright$"]
 default_floating = true
 default_floating_size = { width = 0.3, height = 0.4 }
 default_position = { x = 20, y = 16, anchor = "bottom_right" }
 
 [[window_rule]]
-match.title = "^Picture.?in.?[Pp]icture$"
+match.title = ["^Picture.?in.?[Pp]icture$"]
 default_floating = true
 default_position = { x = 20, y = 16, anchor = "bottom_right" }
 
 [[window_rule]]
-match.app_id = "^center$"
+match.app_id = ["^center$"]
 default_floating = true
 
 [[window_rule]]
