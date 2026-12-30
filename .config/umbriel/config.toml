@@ -103,5 +103,5 @@ match.app_id = "center"
 default_floating = true
 
 [[window_rule]]
-match.app_id = "fullscreen"
+match.app_id = ["fullscreen", "screensaver"]
 default_fullscreen = true
