@@ -12,12 +12,16 @@ setup() {
 		pgrep awww-daemon || awww-daemon &
 		if [ -n "$color" ]; then
 			awww clear "$color"
-			swaybg -c "$color" &
+			if [ -n "$NIRI_SOCKET" ]; then
+				swaybg -c "$color" &
+			fi
 		elif [ -f "$wallpaper" ]; then
 			awww img "$wallpaper"
 			cp "$wallpaper" "$paperfolder/wallpaper"
 			magick "$paperfolder/wallpaper" -scale 2.5% -resize 4000% "$paperfolder/backdrop"
-			swaybg -i "$paperfolder/backdrop" -m fill &
+			if [ -n "$NIRI_SOCKET" ]; then
+				swaybg -i "$paperfolder/backdrop" -m fill &
+			fi
 		fi
 	elif [ -n "$DISPLAY" ]; then
 		if [ -n "$color" ]; then
