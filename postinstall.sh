@@ -30,7 +30,7 @@ arch() {
 	sudo pacman -S --noconfirm noto-fonts-cjk noto-fonts-emoji ttf-liberation ttf-noto-nerd ttf-terminus-nerd # font
 	sudo pacman -S --noconfirm lib32-vulkan-radeon rocm-hip-runtime vulkan-radeon # amd
 	sudo pacman -S --noconfirm intel-media-driver lib32-vulkan-intel libvpl vpl-gpu-rt vulkan-intel # intel
-	sudo pacman -S --noconfirm awww cliphist foot fuzzel grim hypridle hyprland hyprlock kanshi mako niri qt6-wayland satty slurp swaybg waybar wl-clipboard wl-mirror wlr-randr xwayland-satellite # wayland
+	sudo pacman -S --noconfirm awww cliphist foot fuzzel grim hypridle hyprland hyprlock kanshi mako mangowm niri qt6-wayland satty slurp swaybg umbriel waybar wl-clipboard wl-mirror wlr-randr xwayland-satellite # wayland
 	sudo pacman -S --noconfirm clipmenu dunst maim nsxiv numlockx unclutter xclip xcompmgr xdg-desktop-portal-gtk xdo xfce4 xorg-server xorg-xinit xorg-xinput xorg-xrandr xscreensaver xwallpaper # xorg
 	sudo systemctl enable bluetooth.service
 	sudo systemctl enable cups.service
@@ -44,14 +44,14 @@ arch() {
 	cd ~/.local/src && git clone https://github.com/yahngming/dwm && cd dwm && sudo make clean install
 	cd ~/.local/src && git clone https://github.com/yahngming/dmenu && cd dmenu && sudo make clean install
 	cd ~/.local/src && git clone https://github.com/yahngming/st && cd st && sudo make clean install
-	yay -S --noconfirm bibata-cursor-git chicago95-theme dragon-drop mangowm newsraft python-pywalfox wlrctl #base
+	yay -S --noconfirm bibata-cursor-git chicago95-theme dragon-drop newsraft python-pywalfox wlrctl #base
 	yay -S --noconfirm asciiquarium-transparent-git lavat-git neo-matrix ttfx ttysvr # screensaver
 	sudo cp -r ~/.config/keyd/ /etc/
 	sudo cp -r ~/.config/systemd/ /etc/
 	cp ~/.config/fastfetch/config-ibm.jsonc ~/.config/fastfetch/config.jsonc
 	cp ~/.config/waybar/config-chicago.jsonc ~/.config/waybar/config.jsonc
 	cp ~/.config/waybar/style-chicago.css ~/.config/waybar/style.css
-	echo "exec niri-session" > ~/.config/desktop
+	echo "start-umbriel" > ~/.config/desktop
 	echo "ttesvr" > ~/.config/screensaver
 	echo "light" > ~/.config/theme
 	pywalfox install
