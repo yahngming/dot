@@ -1,6 +1,6 @@
 #!/bin/sh
 
-pkill wiremix || (tui wiremix &) && exit
+command -v wiremix && (pkill wiremix || tui wiremix &) && exit
 
 menu="\
 󰓃 Sinks\n\
