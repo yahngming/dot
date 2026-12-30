@@ -1,5 +1,5 @@
 [include]
-files = ["cursor.toml"]
+files = ["colors.toml", "cursor.toml"]
 
 [general]
 autostart = ["autoexec"]
