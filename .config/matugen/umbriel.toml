@@ -1,6 +1,6 @@
 [colors]
 insert_hint = "{{colors.primary.default.hex}}FF"
-shadow = "{{colors.shadow.default.hex}}80"
+shadow = "{{colors.shadow.default.hex}}FF"
 error = "{{colors.error.default.hex}}FF"
 
 [colors.border]
