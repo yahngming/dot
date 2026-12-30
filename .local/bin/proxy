@@ -1,11 +1,9 @@
 #!/bin/sh
 
-proxy="mihomo"
-
 case "$1" in
-	disable ) sudo systemctl disable --now $proxy.service ;;
-	enable  ) sudo systemctl enable --now $proxy.service ;;
-	restart ) sudo systemctl restart $proxy.service ;;
-	help    ) echo "Usage: proxy [disable|enable|restart|help]" ;;
-	*       ) echo "$proxy $(systemctl is-active $proxy.service)" ;;
+	disable ) sudo systemctl disable --now $PROXY.service ;;
+	enable  ) sudo systemctl enable --now $PROXY.service ;;
+	restart ) sudo systemctl restart $PROXY.service ;;
+	help    ) echo "Usage: PROXY [disable|enable|restart|help]" ;;
+	*       ) echo "$PROXY $(systemctl is-active $PROXY.service)" ;;
 esac
