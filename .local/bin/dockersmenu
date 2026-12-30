@@ -11,8 +11,8 @@ choice=$(printf "$menu" | menu "$@")
 name=${choice%% *}
 state=${choice#* }
 
-if [ "$state" == "stopped" ]; then
+if [ "$state" = "stopped" ]; then
 	tui "dockers start $name"
-elif [ "$state" == "running" ]; then
+elif [ "$state" = "running" ]; then
 	tui "dockers stop $name"
 fi
