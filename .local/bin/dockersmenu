@@ -3,8 +3,8 @@
 pkill lazydorcker || (tui lazydocker &) && exit
 
 menu="\
-$(dockers ps open-webui)\n\
-$(dockers ps sub-store)\n\
+$(dockers ls open-webui)\n\
+$(dockers ls sub-store)\n\
 "
 
 choice=$(printf "$menu" | menu "$@")
