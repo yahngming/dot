@@ -73,6 +73,7 @@ action = "overview-open"
 
 [appearance.blur]
 client_requests = false
+optimized = false
 
 [appearance.shadow]
 enabled = false
@@ -81,7 +82,6 @@ enabled = false
 match.namespace = "^launcher$"
 blur = true
 blur_ignore_alpha = 0.5
-blur_optimized = false
 
 [[window_rule]]
 opacity = 0.8
