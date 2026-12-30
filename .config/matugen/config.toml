@@ -41,6 +41,11 @@ input_path = '~/.config/matugen/pywalfox.json'
 output_path = '~/.cache/wal/colors.json'
 post_hook = 'pywalfox update'
 
+[templates.umbriel]
+input_path = '~/.config/matugen/umbriel.toml'
+output_path = '~/.config/umbriel/colors.toml'
+post_hook = 'umbriel msg config-reload'
+
 [templates.waybar]
 input_path = '~/.config/matugen/waybar.css'
 output_path = '~/.config/waybar/colors.css'
