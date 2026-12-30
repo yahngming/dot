@@ -5,6 +5,9 @@ files = ["cursor.toml"]
 autostart = ["autoexec"]
 show_cheatsheet = false
 
+[input.keyboard]
+numlock_toggle = true
+
 [keybinds]
 "Mod+1" = "workspace-switch --index 1"
 "Mod+2" = "workspace-switch --index 2"
@@ -43,17 +46,25 @@ show_cheatsheet = false
 "Mod+U" = "spawn music"
 "Mod+V" = "spawn clipmenu"
 "Mod+Z" = "spawn terminal"
-"Mod+Left" = "window-focus-left"
-"Mod+Down" = "window-focus-down"
-"Mod+Up" = "window-focus-up"
-"Mod+Right" = "window-focus-right"
-"Mod+Backspace" = { action = "window-toggle-floating", repeat = false }
-"Mod+Return" = { action = "window-toggle-windowed-fullscreen", repeat = false }
+"Mod+Tab" = "window-focus-next"
+"Mod+Backspace" = "window-toggle-floating"
+"Mod+BracketLeft" = "window-consume-left"
+"Mod+BracketRight" = "window-consume-right"
+"Mod+Return" = "window-toggle-fullscreen"
 "Mod+Minus" = "window-modify-primary-extent -0.02"
 "Mod+Equal" = "window-modify-primary-extent +0.02"
-"XF86AudioRaiseVolume" = { action = "spawn volume up", allow_when_locked = true }
+"Mod+Down" = "window-focus-down"
+"Mod+Up" = "window-focus-up"
+"Mod+Left" = "window-focus-left"
+"Mod+Right" = "window-focus-right"
+"Mod+WheelDown" = "window-focus-right"
+"Mod+WheelUp" = "window-focus-left"
+"XF86AudioMute" = { action = "spawn volume toggle", allow_when_locked = true, repeat = false }
+"XF86AudioMicMute" = { action = "spawn volume toggle @DEFAULT_SOURCE@", allow_when_locked = true, repeat = false }
 "XF86AudioLowerVolume" = { action = "spawn volume down", allow_when_locked = true }
-"XF86AudioMute" = { action = "spawn volume mute", allow_when_locked = true, repeat = false }
+"XF86AudioRaiseVolume" = { action = "spawn volume up", allow_when_locked = true }
+"XF86MonBrightnessDown" = { action = "spawn brightnessctl s 5%-", allow_when_locked = true }
+"XF86MonBrightnessUp" = { action = "spawn brightnessctl s 5%+", allow_when_locked = true }
 
 [hot_corners.top_left]
 enabled = true
