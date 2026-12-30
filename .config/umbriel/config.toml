@@ -72,6 +72,10 @@ delay_ms = 0
 action = "overview-open"
 
 [[window_rule]]
+match = { focused = true }
+shadow = true
+
+[[window_rule]]
 match.title = "^(Picture-in-Picture|Picture in picture)$"
 default_floating = true
 default_maximize = false
