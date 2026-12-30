@@ -13,7 +13,7 @@ windows\n\
 "
 
 choice=$(printf "$menu" | menu "$@")
-if [ "$choice" == "auto" ]; then
+if [ "$choice" = "auto" ]; then
 	case "$(cat /sys/devices/virtual/dmi/id/product_family)" in
 		*ThinkPad* ) choice="thinkpad" ;;
 	esac
@@ -24,4 +24,4 @@ if [ "$choice" == "auto" ]; then
 fi
 folder="$HOME/.config/fastfetch"
 
-[[ -f $folder/config-$choice.jsonc ]] && cp $folder/config-$choice.jsonc $folder/config.jsonc
+[ -f $folder/config-$choice.jsonc ] && cp $folder/config-$choice.jsonc $folder/config.jsonc
