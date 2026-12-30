@@ -94,7 +94,7 @@ opacity = 0.9
 shadow = true
 
 [[window_rule]]
-match.app_id = ["^bottomright$"]
+match.app_id = ["bottomright"]
 default_floating = true
 default_floating_size = { width = 0.3, height = 0.4 }
 default_position = { x = 20, y = 16, anchor = "bottom_right" }
@@ -105,9 +105,9 @@ default_floating = true
 default_position = { x = 20, y = 16, anchor = "bottom_right" }
 
 [[window_rule]]
-match.app_id = ["^center$"]
+match.app_id = ["center"]
 default_floating = true
 
 [[window_rule]]
-match.app_id = ["^fullscreen$", "^screensaver$"]
+match.app_id = ["fullscreen", "screensaver", "steam_app"]
 default_fullscreen = true
