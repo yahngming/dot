@@ -39,7 +39,7 @@ setup() {
 		*hyprland* ) hyprctl setcursor "$XCURSOR_THEME" 24 ;;
 		*mango*    ) echo -e "cursor_theme=$XCURSOR_THEME" > ~/.config/mango/cursor.conf ;;
 		*niri*     ) echo -e "cursor {\n\txcursor-theme \"$XCURSOR_THEME\"\n}" > ~/.config/niri/cursor.kdl ;;
-		*umbriel*  ) echo -e "[input.cursor]\ntheme=$XCURSOR_THEME" > ~/.config/umbriel/cursor.toml ;;
+		*umbriel*  ) echo -e "[input.cursor]\ntheme=\"$XCURSOR_THEME\"" > ~/.config/umbriel/cursor.toml ;;
 		*          ) xrdb -merge ~/.config/xorg/xresources ;;
 	esac
 	brightnessctl -sd *:kbd_backlight set "$KBD_BACKLIGHT"
