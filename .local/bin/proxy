@@ -2,7 +2,7 @@
 
 proxy="mihomo"
 
-case "$@" in
+case "$1" in
 	disable ) sudo systemctl disable --now $proxy.service ;;
 	enable  ) sudo systemctl enable --now $proxy.service ;;
 	restart ) sudo systemctl restart $proxy.service ;;
