@@ -1,7 +1,7 @@
 [colors]
+error = "{{colors.error.default.hex}}FF"
 insert_hint = "{{colors.primary.default.hex}}FF"
 shadow = "{{colors.shadow.default.hex}}FF"
-error = "{{colors.error.default.hex}}FF"
 
 [colors.border]
 focused = "{{colors.primary.default.hex}}FF"
@@ -11,3 +11,4 @@ outer = "{{colors.error.default.hex}}FF"
 [colors.overview]
 background_tint = "{{colors.background.default.hex}}80"
 workspace_background = "{{colors.surface_container.default.hex}}66"
+badge = "{{colors.primary.default.hex}}FF"
