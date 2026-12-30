@@ -47,6 +47,7 @@ numlock_toggle = true
 "Mod+U" = "spawn music"
 "Mod+V" = "spawn clipmenu"
 "Mod+Z" = "spawn terminal"
+"Mod+Grave" = "scratchpad-toggle"
 "Mod+Minus" = "window-modify-primary-extent -0.02"
 "Mod+Equal" = "window-modify-primary-extent +0.02"
 "Mod+Backspace" = "window-toggle-floating"
