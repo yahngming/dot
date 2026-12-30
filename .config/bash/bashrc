@@ -32,12 +32,6 @@ start() {
 			export NOTIFY="dunst"
 			export TERMINAL="st"
 			;;
-		*hyprland*|*mango*|*niri*)
-			export BAR="waybar"
-			export LAUNCHER="fuzzel"
-			export NOTIFY="mako"
-			export TERMINAL="foot"
-			;;
 		*xfce*)
 			export EDITOR="gvim"
 			export FILES="thunar"
@@ -45,6 +39,12 @@ start() {
 			export NOTIFY="xfce4-notifyd"
 			export QT_STYLE_OVERRIDE="Windows"
 			export TERMINAL="xfce4-terminal"
+			;;
+		*)
+			export BAR="waybar"
+			export LAUNCHER="fuzzel"
+			export NOTIFY="mako"
+			export TERMINAL="foot"
 			;;
 	esac
 	eval "$DESKTOP"
