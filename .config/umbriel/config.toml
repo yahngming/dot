@@ -6,7 +6,6 @@ autostart = ["autoexec"]
 show_cheatsheet = false
 
 [keybinds]
-"Mod" = "spawn launcher"
 "Mod+1" = "workspace-switch --index 1"
 "Mod+2" = "workspace-switch --index 2"
 "Mod+3" = "workspace-switch --index 3"
@@ -38,6 +37,7 @@ show_cheatsheet = false
 "Mod+O" = "overview-toggle"
 "Mod+P" = "spawn powermenu"
 "Mod+Q" = "window-close"
+"Mod+R" = "spawn launcher"
 "Mod+S" = "spawn screenshot"
 "Mod+T" = "spawn topper"
 "Mod+U" = "spawn music"
