@@ -99,6 +99,12 @@ default_floating_size = { width = 0.3, height = 0.4 }
 default_position = { x = 20, y = 16, anchor = "bottom_right" }
 
 [[window_rule]]
+match.title = "^Picture.?in.?[Pp]icture$"
+default_floating = true
+default_floating_size = { width = 0.3, height = 0.4 }
+default_position = { x = 20, y = 16, anchor = "bottom_right" }
+
+[[window_rule]]
 match.app_id = "center"
 default_floating = true
 
