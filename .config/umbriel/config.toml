@@ -90,6 +90,7 @@ shadow = false
 [[window_rule]]
 match.is_focused = true
 opacity = 0.9
+shadow = true
 
 [[window_rule]]
 match.app_id = ["bottomright"]
