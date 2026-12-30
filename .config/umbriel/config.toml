@@ -6,37 +6,7 @@ autostart = ["autoexec"]
 show_cheatsheet = false
 
 [keybinds]
-"Mod+Z" = { action = "spawn terminal", repeat = false }
 "Mod" = "spawn noctalia msg panel-toggle launcher"
-"Mod+Q" = { action = "window-close", repeat = false }
-"Mod+Escape" = "session-quit"
-"XF86AudioRaiseVolume" = { action = "spawn noctalia msg volume-up", allow_when_locked = true }
-"XF86AudioLowerVolume" = { action = "spawn noctalia msg volume-down", allow_when_locked = true }
-"XF86AudioMute" = { action = "spawn noctalia msg volume-mute", allow_when_locked = true, repeat = false }
-"XF86AudioPlay" = { action = "spawn noctalia msg media toggle", allow_when_locked = true, repeat = false }
-"XF86AudioNext" = { action = "spawn noctalia msg media next", allow_when_locked = true }
-"XF86AudioPrev" = { action = "spawn noctalia msg media previous", allow_when_locked = true }
-"XF86MonBrightnessUp" = { action = "spawn noctalia msg brightness-up", allow_when_locked = true }
-"XF86MonBrightnessDown" = { action = "spawn noctalia msg brightness-down", allow_when_locked = true }
-"Mod+Left" = "window-focus-left"
-"Mod+Down" = "window-focus-down"
-"Mod+Up" = "window-focus-up"
-"Mod+Right" = "window-focus-right"
-"Mod+H" = "window-focus-left"
-"Mod+J" = "window-focus-down"
-"Mod+K" = "window-focus-up"
-"Mod+L" = "window-focus-right"
-"Mod+Backspace" = { action = "window-toggle-floating", repeat = false }
-"Mod+P" = { action = "window-toggle-pinned", repeat = false }
-"Mod+M" = { action = "window-toggle-maximize-to-edges", repeat = false }
-"Mod+Return" = { action = "window-toggle-windowed-fullscreen", repeat = false }
-"Mod+R" = "window-cycle-primary-extent"
-"Mod+Minus" = "window-modify-primary-extent -0.02"
-"Mod+Equal" = "window-modify-primary-extent +0.02"
-"Mod+Comma" = "window-consume-left"
-"Mod+Period" = "window-consume-right"
-"Mod+O" = { action = "overview-toggle", repeat = false }
-"Alt+Tab" = "window-switcher-hold"
 "Mod+1" = "workspace-switch --index 1"
 "Mod+2" = "workspace-switch --index 2"
 "Mod+3" = "workspace-switch --index 3"
@@ -55,6 +25,35 @@ show_cheatsheet = false
 "Mod+Shift+7" = "window-move-to-workspace --index 7"
 "Mod+Shift+8" = "window-move-to-workspace --index 8"
 "Mod+Shift+9" = "window-move-to-workspace --index 9"
+"Mod+B" = "spawn browser"
+"Mod+H" = "window-focus-left"
+"Mod+J" = "window-focus-down"
+"Mod+K" = "window-focus-up"
+"Mod+L" = "window-focus-right"
+"Mod+O" = "overview-toggle"
+"Mod+Q" = "window-close"
+"Mod+Z" = "spawn terminal"
+"Mod+Escape" = "session-quit"
+"XF86AudioRaiseVolume" = { action = "spawn noctalia msg volume-up", allow_when_locked = true }
+"XF86AudioLowerVolume" = { action = "spawn noctalia msg volume-down", allow_when_locked = true }
+"XF86AudioMute" = { action = "spawn noctalia msg volume-mute", allow_when_locked = true, repeat = false }
+"XF86AudioPlay" = { action = "spawn noctalia msg media toggle", allow_when_locked = true, repeat = false }
+"XF86AudioNext" = { action = "spawn noctalia msg media next", allow_when_locked = true }
+"XF86AudioPrev" = { action = "spawn noctalia msg media previous", allow_when_locked = true }
+"XF86MonBrightnessUp" = { action = "spawn noctalia msg brightness-up", allow_when_locked = true }
+"XF86MonBrightnessDown" = { action = "spawn noctalia msg brightness-down", allow_when_locked = true }
+"Mod+Left" = "window-focus-left"
+"Mod+Down" = "window-focus-down"
+"Mod+Up" = "window-focus-up"
+"Mod+Right" = "window-focus-right"
+"Mod+Backspace" = { action = "window-toggle-floating", repeat = false }
+"Mod+Return" = { action = "window-toggle-windowed-fullscreen", repeat = false }
+"Mod+R" = "window-cycle-primary-extent"
+"Mod+Minus" = "window-modify-primary-extent -0.02"
+"Mod+Equal" = "window-modify-primary-extent +0.02"
+"Mod+Comma" = "window-consume-left"
+"Mod+Period" = "window-consume-right"
+"Alt+Tab" = "window-switcher-hold"
 "Mod+Backslash" = "scratchpad-toggle"
 
 [hot_corners.top_left]
