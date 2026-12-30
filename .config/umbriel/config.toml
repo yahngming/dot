@@ -71,6 +71,14 @@ enabled = true
 delay_ms = 0
 action = "overview-open"
 
+[appearance.shadow]
+enabled = false
+
+[[layer_rule]]
+match.namespace = "^launcher$"
+blur = true
+blur_optimized = false
+
 [[window_rule]]
 match.is_focused = true
 shadow = true
