@@ -57,6 +57,7 @@ show_cheatsheet = false
 
 [hot_corners.top_left]
 enabled = true
+delay_ms = 0
 action = "overview-open"
 
 [[window_rule]]
