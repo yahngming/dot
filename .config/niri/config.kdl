@@ -201,6 +201,6 @@ window-rule {
 	match app-id="DoomRunner"
 	match app-id="libreoffice"
 	match app-id="steam"
-	match title="auncher"
+	match title="launcher"
 	open-floating false
 }
