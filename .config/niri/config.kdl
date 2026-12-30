@@ -50,7 +50,7 @@ binds {
 	Mod+D                 { spawn "transmenu"; }
 	Mod+E                 { spawn "editor"; }
 	Mod+F                 { spawn "files"; }
-	Mod+G                 { spawn "game"; }
+	Mod+G                 { spawn "games"; }
 	Mod+I                 { spawn "settings"; }
 	Mod+M                 { spawn "mail"; }
 	Mod+N                 { spawn "news"; }
