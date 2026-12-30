@@ -72,7 +72,7 @@ delay_ms = 0
 action = "overview-open"
 
 [[window_rule]]
-match = { focused = true }
+match.is_focused = true
 shadow = true
 
 [[window_rule]]
