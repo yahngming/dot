@@ -1,6 +1,6 @@
 #!/bin/sh
 
-pkill lazydocker || (tui lazydocker &) && exit
+command -v lazydocker && (pkill lazydocker || tui lazydocker &) && exit
 
 menu="\
 $(dockers ls open-webui)\n\
