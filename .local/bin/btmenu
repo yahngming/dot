@@ -1,6 +1,6 @@
 #!/bin/sh
 
-pkill bluetui || (tui bluetui &) && exit
+command -v bluetui && (pkill bluetui || tui bluetui &) && exit
 
 # Constants
 divider="---------"
