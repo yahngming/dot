@@ -6,7 +6,7 @@ autostart = ["autoexec"]
 show_cheatsheet = false
 
 [keybinds]
-"Mod" = "spawn noctalia msg panel-toggle launcher"
+"Mod" = "spawn launcher"
 "Mod+1" = "workspace-switch --index 1"
 "Mod+2" = "workspace-switch --index 2"
 "Mod+3" = "workspace-switch --index 3"
@@ -25,23 +25,24 @@ show_cheatsheet = false
 "Mod+Shift+7" = "window-move-to-workspace --index 7"
 "Mod+Shift+8" = "window-move-to-workspace --index 8"
 "Mod+Shift+9" = "window-move-to-workspace --index 9"
+"Mod+A" = "spawn aimenu"
 "Mod+B" = "spawn browser"
-"Mod+H" = "window-focus-left"
-"Mod+J" = "window-focus-down"
-"Mod+K" = "window-focus-up"
-"Mod+L" = "window-focus-right"
+"Mod+C" = "spawn calculator"
+"Mod+D" = "spawn transmenu"
+"Mod+E" = "spawn editor"
+"Mod+F" = "spawn files"
+"Mod+G" = "spawn games"
+"Mod+I" = "spawn settings"
+"Mod+M" = "spawn mail"
+"Mod+N" = "spawn news"
 "Mod+O" = "overview-toggle"
+"Mod+P" = "spawn powermenu"
 "Mod+Q" = "window-close"
+"Mod+S" = "spawn screenshot"
+"Mod+T" = "spawn topper"
+"Mod+U" = "spawn music"
+"Mod+V" = "spawn clipmenu"
 "Mod+Z" = "spawn terminal"
-"Mod+Escape" = "session-quit"
-"XF86AudioRaiseVolume" = { action = "spawn noctalia msg volume-up", allow_when_locked = true }
-"XF86AudioLowerVolume" = { action = "spawn noctalia msg volume-down", allow_when_locked = true }
-"XF86AudioMute" = { action = "spawn noctalia msg volume-mute", allow_when_locked = true, repeat = false }
-"XF86AudioPlay" = { action = "spawn noctalia msg media toggle", allow_when_locked = true, repeat = false }
-"XF86AudioNext" = { action = "spawn noctalia msg media next", allow_when_locked = true }
-"XF86AudioPrev" = { action = "spawn noctalia msg media previous", allow_when_locked = true }
-"XF86MonBrightnessUp" = { action = "spawn noctalia msg brightness-up", allow_when_locked = true }
-"XF86MonBrightnessDown" = { action = "spawn noctalia msg brightness-down", allow_when_locked = true }
 "Mod+Left" = "window-focus-left"
 "Mod+Down" = "window-focus-down"
 "Mod+Up" = "window-focus-up"
@@ -50,6 +51,9 @@ show_cheatsheet = false
 "Mod+Return" = { action = "window-toggle-windowed-fullscreen", repeat = false }
 "Mod+Minus" = "window-modify-primary-extent -0.02"
 "Mod+Equal" = "window-modify-primary-extent +0.02"
+"XF86AudioRaiseVolume" = { action = "spawn volume up", allow_when_locked = true }
+"XF86AudioLowerVolume" = { action = "spawn volume down", allow_when_locked = true }
+"XF86AudioMute" = { action = "spawn volume mute", allow_when_locked = true, repeat = false }
 
 [hot_corners.top_left]
 enabled = true
