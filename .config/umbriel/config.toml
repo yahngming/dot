@@ -48,13 +48,8 @@ show_cheatsheet = false
 "Mod+Right" = "window-focus-right"
 "Mod+Backspace" = { action = "window-toggle-floating", repeat = false }
 "Mod+Return" = { action = "window-toggle-windowed-fullscreen", repeat = false }
-"Mod+R" = "window-cycle-primary-extent"
 "Mod+Minus" = "window-modify-primary-extent -0.02"
 "Mod+Equal" = "window-modify-primary-extent +0.02"
-"Mod+Comma" = "window-consume-left"
-"Mod+Period" = "window-consume-right"
-"Alt+Tab" = "window-switcher-hold"
-"Mod+Backslash" = "scratchpad-toggle"
 
 [hot_corners.top_left]
 enabled = true
