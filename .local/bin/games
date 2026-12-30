@@ -1,3 +1,11 @@
 #!/bin/sh
 
-GTK_IM_MODULE=xim /usr/bin/steam -system-composer "$@"
+if pgrep -x steam && [ -z "$*" ]; then
+	case "$DESKTOP" in
+		*dwm*|*xfce* ) xdo activate -N steam ;;
+		*hyprland*   ) hyprctl dispatch focuswindow steam ;;
+		*            ) wlrctl window focus steam ;;
+	esac
+else
+	GTK_IM_MODULE=xim /usr/bin/steam -system-composer "$@"
+fi
