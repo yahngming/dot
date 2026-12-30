@@ -12,7 +12,7 @@
 		"menu-file": "~/.config/waybar/startmenu.xml",
 		"menu-actions": {
 			"internetexplorer": "browser",
-			"steam": "game",
+			"steam": "games",
 			"programs": "launcher",
 			"documents": "files",
 			"settings": "settings",
