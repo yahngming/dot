@@ -1,7 +1,19 @@
 #!/bin/sh
 
 case "$1" in
-	off ) hyprctl dispatch dpms off; niri msg action power-off-monitors ;;
-	on  ) hyprctl dispatch dpms on; niri msg action power-on-monitors; brightnessctl -r; brightnessctl -rd *:kbd_backlight ;;
-	*   ) echo "Usage: dpms [off|on]" ;;
+	off)
+		hyprctl dispatch dpms off
+		niri msg action power-off-monitors
+		umbriel msg dpms-off
+		;;
+	on)
+		hyprctl dispatch dpms on
+		niri msg action power-on-monitors
+		umbriel msg dpms-on
+		brightnessctl -r
+		brightnessctl -rd *:kbd_backlight
+		;;
+	*)
+		echo "Usage: dpms [off|on]"
+		;;
 esac
