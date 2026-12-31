@@ -10,6 +10,7 @@ case "$1" in
 		hyprctl dispatch dpms on
 		niri msg action power-on-monitors
 		umbriel msg dpms-on
+		kanshictl reload
 		brightnessctl -r
 		brightnessctl -rd *:kbd_backlight
 		;;
