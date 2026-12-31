@@ -1,6 +1,7 @@
 #!/bin/sh
 
 arch() {
+	sudo sed -i 's/timeout.*/timeout 1/' /boot/loader/loader.conf
 	sudo sed -i 's/LOGIN_TIMEOUT.*/LOGIN_TIMEOUT 0/' /etc/login.defs
 	sudo sed -i '/#\[multilib\]/,+1s/^#//' /etc/pacman.conf
 	sudo pacman -Syu --needed --noconfirm archlinux-keyring
