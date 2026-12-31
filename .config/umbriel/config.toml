@@ -81,7 +81,7 @@ client_requests = false
 optimized = false
 
 [appearance.title_bar]
-font = "monospace"
+font = "sans-serif"
 
 [[layer_rule]]
 match.namespace = ["^launcher$"]
