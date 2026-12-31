@@ -91,6 +91,10 @@ blur = true
 shadow = false
 
 [[window_rule]]
+match.is_alone = true
+default_maximize = true
+
+[[window_rule]]
 match.is_focused = true
 opacity = 0.9
 shadow = true
