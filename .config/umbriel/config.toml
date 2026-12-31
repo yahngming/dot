@@ -80,6 +80,9 @@ action = "overview-toggle"
 client_requests = false
 optimized = false
 
+[appearance.title_bar]
+font = "monospace"
+
 [[layer_rule]]
 match.namespace = ["^launcher$"]
 blur = true
