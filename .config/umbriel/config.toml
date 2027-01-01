@@ -6,6 +6,21 @@ autostart = ["autoexec"]
 xwayland_native_resolution = true
 show_cheatsheet = false
 
+[appearance.blur]
+client_requests = false
+optimized = false
+
+[appearance.title_bar]
+font = "monospace"
+
+[overview]
+right_button_pan = true
+
+[hot_corners.top_left]
+enabled = true
+delay_ms = 0
+action = "overview-toggle"
+
 [input.keyboard]
 numlock_toggle = true
 
@@ -70,18 +85,6 @@ natural_scroll = true
 "XF86AudioRaiseVolume" = { action = "spawn volume up", allow_when_locked = true }
 "XF86MonBrightnessDown" = { action = "spawn brightnessctl s 5%-", allow_when_locked = true }
 "XF86MonBrightnessUp" = { action = "spawn brightnessctl s 5%+", allow_when_locked = true }
-
-[hot_corners.top_left]
-enabled = true
-delay_ms = 0
-action = "overview-toggle"
-
-[appearance.blur]
-client_requests = false
-optimized = false
-
-[appearance.title_bar]
-font = "monospace"
 
 [[layer_rule]]
 match.namespace = ["^launcher$"]
