@@ -69,7 +69,7 @@ natural_scroll = true
 "Mod+Minus" = "window-modify-primary-extent -0.02"
 "Mod+Equal" = "window-modify-primary-extent +0.02"
 "Mod+Backspace" = "window-toggle-floating"
-"Mod+Tab" = "window-focus-last"
+"Mod+Tab" = "window-focus-next"
 "Mod+BracketLeft" = "window-consume-left"
 "Mod+BracketRight" = "window-consume-right"
 "Mod+Return" = "window-toggle-fullscreen"
@@ -79,6 +79,7 @@ natural_scroll = true
 "Mod+Right" = "window-focus-right"
 "Mod+WheelDown" = "window-focus-right"
 "Mod+WheelUp" = "window-focus-left"
+"Alt+Tab" = "window-focus-last"
 "XF86AudioMute" = { action = "spawn volume toggle", allow_when_locked = true, repeat = false }
 "XF86AudioMicMute" = { action = "spawn volume toggle @DEFAULT_SOURCE@", allow_when_locked = true, repeat = false }
 "XF86AudioLowerVolume" = { action = "spawn volume down", allow_when_locked = true }
